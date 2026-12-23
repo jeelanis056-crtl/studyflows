@@ -19,7 +19,7 @@ import type {
 export const DEMO_USER: UserProfile = {
   uid: 'demo-student-001',
   displayName: 'Student',
-  email: 'student@studyai.demo',
+  email: 'kuruvakarthik777@gmail.com',
   college: 'JNTU Hyderabad',
   branch: 'B.Tech CSE — Semester 5',
   xp: 2840,

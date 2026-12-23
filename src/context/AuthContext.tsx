@@ -408,7 +408,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
       const next: UserProfile = {
         ...DEMO_USER,
         displayName: 'Student',
-        email: 'student@studyai.local',
+        email: 'kuruvakarthik777@gmail.com',
         isDemo: true,
       };
       setUser(next);

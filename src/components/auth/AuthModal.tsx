@@ -604,7 +604,7 @@ export function AuthModal() {
                           required
                           value={email}
                           onChange={(e) => setEmail(e.target.value)}
-                          placeholder="student@university.edu"
+                          placeholder="kuruvakarthik777@gmail.com"
                           className="w-full rounded-xl pl-10 pr-3 py-2.5 text-sm bg-[#F4F7FC] dark:bg-[#123B85]/50 text-[#071A3D] dark:text-white border border-[#123B85]/15 dark:border-white/20 outline-none focus:ring-2 focus:ring-[#2563EB]/50"
                         />
                       </div>
@@ -640,7 +640,7 @@ export function AuthModal() {
                       <button
                         type="button"
                         onClick={() => {
-                          const targetEmail = email.trim() || 'student@university.edu';
+                          const targetEmail = email.trim() || 'kuruvakarthik777@gmail.com';
                           setVerifyScreenEmail(targetEmail);
                           handleGenerateEmailOtp();
                         }}
